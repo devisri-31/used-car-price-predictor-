@@ -1,6 +1,5 @@
-
 streamlit
-pandas
-numpy
-scikit-learn
-joblib
+pandas==<Colab pandas version>
+numpy==<Colab numpy version>
+scikit-learn==<Colab sklearn version>
+joblib==<Colab joblib version>
